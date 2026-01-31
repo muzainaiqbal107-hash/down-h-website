@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+
+    <style>
+        :root {
+            --bg1: #090002;
+            --bg2: #030001;
+            --pink: #0a0005;
+            --deep-pink: #090004;
+            --gold: #040200;
+            --text: #030303;
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            
+            margin: 0;
+            font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+            background: linear-gradient(180deg, var(--bg1), var(--bg2));
+            color: var(--text);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+        }
+
+        .card {
+            width: 1000px;
+            max-width: 100%;
+            background: linear-gradient(180deg, rgba(243, 244, 245, 0.979), rgba(242, 239, 243, 0.311));
+            border-radius: 18px;
+            padding: 40px 48px;
+            box-shadow: 0 8px 30px rgba(248, 249, 249, 0.932);
+            overflow: hidden;
+            border: 6px solid rgba(8, 8, 8, 0.989);
+        }
+
+        .corner {
+            position: absolute;
+            width: 210px;
+            height: 210px;
+            background: radial-gradient(circle at 30% 30%, #0b0b0ba6 0%, rgba(3, 3, 3, 0.951) 25%, transparent 40%), radial-gradient(circle at 70% 70%, #050505 0%, transparent 45%);
+            border-radius: 50%;
+            opacity: 0.95;
+            pointer-events: none;
+        }
+
+        .corner.top-left {
+            left: -70px;
+            top: -70px;
+            transform: rotate(-15deg)
+        }
+
+        .corner.top-right {
+            right: -70px;
+            top: -70px;
+            transform: rotate(15deg)
+        }
+
+        .bottom-flower {
+            position: absolute;
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            right: 24px;
+            bottom: -40px;
+            background: radial-gradient(circle at 35% 35%, #c5a099 0%, #060300a1 30%, transparent 55%);
+            opacity: 0.9;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .invite-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 35px;
+            margin: 8px 0 6px 0;
+            color: black;
+            letter-spacing: 0.4px;
+        }
+
+
+        .name {
+            font-family: 'Playfair Display', serif;
+            font-size: 40px;
+            color: rgb(6, 6, 6);
+            margin: 20px 0 8px 0;
+            letter-spacing: 0.6px;
+        }
+
+
+        .details {
+            text-align: center;
+            margin-top: 18px;
+            font-size: 25px;
+            color: white;
+        }
+
+        .row {
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        .info-card {
+            padding: 14px 20px;
+            border-radius: 12px;
+            border: 2px solid rgb(17, 0, 0);
+            box-shadow: 0 6px 18px whitesmoke;
+            margin-top: 14px;
+        }
+
+        @media (max-width:540px) {
+            .card {
+                padding: 22px;
+            }
+
+            .baby-name {
+                font-size: 28px
+            }
+
+            .invite-title {
+                font-size: 24px
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="card">
+
+
+        <div class="header">
+            <div class="invite-title"><i>It's My Birthday</i> </div>
+        </div>
+
+        <div style="text-align:center;">
+            <div class="name">Muzaina</div>
+        </div>
+
+        <div class="details">
+            <div class="row">
+                <div class="info-card"><i>Sturday | 1st November, 2025 | 12:00AM</i></div>
+                <div class="info-card"><i>✨"Then start a new chapter of my life will begin"✨
+                </div>
+                <div class="info-card"><i>May your destiny shine with timeless grace and golden triumphs beyond imagination</i></div>
+                </div>
+                <div class="info-card"
+                style="color:rgba(0, 0, 0, 0.986);">⨳<i>FINELLY, The day has finally arrived.</i>⨳</div> 
+            </div>
+
+        </div>
+
+    </div>
+
+    </div>
+
+</body>
+
+</html>
